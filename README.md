@@ -4,13 +4,13 @@ Raspberry Pi, Orange Pi x86/AMD64/ARM y Portables USB Key's
 
 Kernel v3.1.8 LTS (Stable) | Web UI v4.1.5 | LauncherOTA v2.1
 
-Subservicios - https://WKLabs
+Subservicios - https://
 
-WebApp - https://WebApp
+WebApp - https://
 
 Background Login - https://github.com/XDEVGMS/WK0S/tree/main/WKBGround
 
-Idiomas+ - https://LNG
+Idiomas+ - https://
 
 Hecho con ❤️ por el equipo de XDEV Team, Nayeli, Kenai y ZKS.
 
