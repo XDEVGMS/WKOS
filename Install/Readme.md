@@ -1,3 +1,5 @@
+DISCLAIMER
+
 ENG.
 This automated installer bash script is provided "AS IS" without warranty of any kind, 
 either expressed or implied, including, but not limited to, the implied warranties of 
