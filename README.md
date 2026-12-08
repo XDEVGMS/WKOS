@@ -25,13 +25,13 @@ Linux (armv6 / v7, arm64 and amd64)
 Install the latest version of Raspberry Pi OS / Armbian / Debian on an SD card / boot drive and boot it up. After setup and initialization is done, connect to it via SSH or use the Terminal App on your desktop to enter the following command
 
 ```bash
-wget .sh
+wget -O install_wkos.sh https://raw.githubusercontent.com/XDEVGMS/WKOS/refs/heads/main/Install/install_wkos.sh && bash install_wkos.sh
 ```
 
 Uninstall WKOS from the terminal
 
 ```bash
-wget .sh
+wget -O uninstall_wkos.sh https://raw.githubusercontent.com/XDEVGMS/WKOS/refs/heads/main/Install/uninstall_wkos.sh && bash uninstall_wkos.sh
 ```
 
 ![](https://i.imgur.com/waxVImv.png)
