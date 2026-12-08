@@ -5,11 +5,13 @@ Ej: Raspberry Pi 4B, Raspberry Pi Zero W, Orange Pi, tiny VPS en lightsail o ram
 
 Kernel v3.1.8 LTS (Stable) | Web UI v4.1.5 | LauncherOTA v2.1
 
-Subservicios - https://
+WKOSServ Subservicios - https://
 
-WebApp - https://
+WKOSApps Aplicaciones web - https://
 
-Background Login - https://github.com/XDEVGMS/WK0S/tree/main/WKBGround
+WKOSGames juegos web - http://
+
+Background video Login - https://github.com/XDEVGMS/WK0S/tree/main/WKBGround
 
 Idiomas+ - https://
 
