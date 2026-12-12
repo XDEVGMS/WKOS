@@ -67,17 +67,17 @@ fi
 
 # Download the corresponding executable from Release Oficial / NAVI
 if [[ $arch == "amd64" ]]; then
-  download_url="https://github.com/YMKTEAM/WKOSX/releases/download/OS/webkeyos_linux_amd64"
+  download_url="https://github.com/XDEVGMS/WKOS/releases/download/main/webkeyos_linux_amd64"
 elif [[ $arch == "arm64" ]]; then
-  download_url="https://github.com/YMKTEAM/WKOSX/releases/download/OS/webkeyos_linux_arm64"
+  download_url="https://github.com/XDEVGMS/WKOS/releases/download/main/webkeyos_linux_arm64"
 elif [[ $arch == "arm" ]]; then
-  download_url="https://github.com/YMKTEAM/WKOSX/releases/download/OS/webkeyos_linux_arm"
+  download_url="https://github.com/XDEVGMS/WKOS/releases/download/main/webkeyos_linux_arm"
 elif [[ $arch == "windows_amd64" ]]; then
-  download_url="https://github.com/YMKTEAM/WKOSX/releases/download/OS/webkeyos_windows_amd64.exe"
+  download_url="https://github.com/XDEVGMS/WKOS/releases/download/main/webkeyos_linux_amd64.exe"
 elif [[ $arch == "windows_arm64" ]]; then
   download_url="" #webkeyos_windows_arm64.exe
 else
-  download_url="https://github.com/YMKTEAM/WKOSX/releases/download/OS/webkeyos_${arch}"
+  download_url="https://github.com/XDEVGMS/WKOS/releases/download/main/webkeyos_${arch}"
 fi
 
 # Download the WebKeyOS binary
@@ -86,7 +86,7 @@ wget -O webkeyos "${download_url}"
 chmod +x webkeyos
 
 # Download the Webpack
-wget -O wkui.tar.gz "https://github.com/YMKTEAM/WKOSX/releases/download/OS/wkui.tar.gz"
+wget -O wkui.tar.gz "https://github.com/XDEVGMS/WKOS/releases/download/main/wkui.tar.gz"
 
 # Check if the platform is supported for the LauncherOTA
 if [[ "$arch" == "amd64" || "$arch" == "arm" || "$arch" == "arm64" ]]; then
@@ -98,13 +98,13 @@ if [[ "$arch" == "amd64" || "$arch" == "arm" || "$arch" == "arm64" ]]; then
           echo "Downloading WebKeyOS LauncherOTA from GITHUB/ ..."
           case "$arch" in
               amd64)
-                  launcher_url="https://github.com/YMKTEAM/WKOSX/releases/download/OS/launcherOTA_linux_amd64"
+                  launcher_url="https://github.com/XDEVGMS/WKOS/releases/download/main/launcherOTA_linux_amd64"
                   ;;
               arm)
-                  launcher_url="https://github.com/YMKTEAM/WKOSX/releases/download/OS/launcherOTA_linux_arm"
+                  launcher_url="https://github.com/XDEVGMS/WKOS/releases/download/main/launcherOTA_linux_arm"
                   ;;
               arm64)
-                  launcher_url="https://github.com/YMKTEAM/WKOSX/releases/download/OS/launcherOTA_linux_arm64"
+                  launcher_url="https://github.com/XDEVGMS/WKOS/releases/download/main/launcherOTA_linux_arm64"
                   ;;
               *)
                   echo "Unsupported architecture for WebKeyOS LauncherOTA"
