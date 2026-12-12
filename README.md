@@ -44,6 +44,12 @@ Install WKOS from the Terminal for Orange Pi
 wget -O install_wkos_orpi.sh https://raw.githubusercontent.com/XDEVGMS/WKOS/refs/heads/main/Install/install_wkos_orpi.sh && bash install_wkos_orpi.sh
 ```
 
+Update Launcher WKOS from the Terminal for General
+
+```bash
+wget -O install_wkos_orpi.sh https://raw.githubusercontent.com/XDEVGMS/WKOS/refs/heads/main/Install/install_wkos_orpi.sh && bash install_wkos_orpi.sh
+```
+
 Uninstall WKOS from the terminal
 
 ```bash
