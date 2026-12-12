@@ -3,17 +3,13 @@
 WebKeyOS - Sistema operativo de escritorio web para plataformas de baja potencin.
 Ej: Raspberry Pi 4B, Raspberry Pi Zero W, Orange Pi, tiny VPS en lightsail o ramnode, testeado en Debian Linux) y Portables USB Key's
 
-Kernel v3.1.8 LTS (Stable) | Web UI v4.1.5 | LauncherOTA v2.1
+Kernel v3.1.9 LTS (Stable) | Web UI v4.1.5 | LauncherOTA v2.1
 
-WKOSServ Subservicios - https://
-
-WKOSApps Aplicaciones web - https://
-
-WKOSGames juegos web - http://
-
-Background video Login - https://github.com/XDEVGMS/WK0S/tree/main/WKBGround
-
-Idiomas+ - https://
+WKOSServ Subservicios
+WKOSApps Aplicaciones web
+WKOSGames juegos web
+WKOSLng
+WKOSBg video Login
 
 Hecho con ❤️ por el equipo de XDEV Team, Nayeli, Kenai y ZKS.
 
