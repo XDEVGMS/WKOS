@@ -25,13 +25,14 @@ Hecho con ❤️ por el equipo de XDEV Team, Nayeli, Kenai y ZKS.
 
 ![](https://i.imgur.com/waxVImv.png)
 
-Install WKOS from the Terminal
 
 Linux (armv6 / v7, arm64 and amd64)
 
 *(e.g. Raspberry Pi 4B, Raspberry Pi Zero W, Orange Pi, tiny VPS on lightsail or ramnode, only tested with Debian based Linux)*
 
 Install the latest version of Raspberry Pi OS / Armbian / Debian on an SD card / boot drive and boot it up. After setup and initialization is done, connect to it via SSH or use the Terminal App on your desktop to enter the following command
+
+Install WKOS from the Terminal
 
 ```bash
 wget -O install_wkos.sh https://raw.githubusercontent.com/XDEVGMS/WKOS/refs/heads/main/Install/install_wkos.sh && bash install_wkos.sh
