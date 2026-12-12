@@ -8,9 +8,13 @@ Ej: Raspberry Pi 4B, Raspberry Pi Zero W, Orange Pi, tiny VPS en lightsail o ram
 -LauncherOTA v2.1
 
 -WKOSServ Subservicios
+
 -WKOSApps Aplicaciones web
+
 -WKOSGames juegos web
+
 -WKOSLng
+
 -WKOSBg video Login
 
 Hecho con ❤️ por el equipo de XDEV Team, Nayeli, Kenai y ZKS.
