@@ -9,7 +9,7 @@ __        __   _     _  __           ___  ____
                               |___/             
 							  
 ----- WebKeyOS | TENSOR CORE Installer GXDEV -----	
------------------------------ v3.X.X LTS ---------
+----- Orange pi ------------- v3.X.X LTS ---------
 EOF
 
 echo ""
