@@ -32,10 +32,16 @@ Linux (armv6 / v7, arm64 and amd64)
 
 Install the latest version of Raspberry Pi OS / Armbian / Debian on an SD card / boot drive and boot it up. After setup and initialization is done, connect to it via SSH or use the Terminal App on your desktop to enter the following command
 
-Install WKOS from the Terminal
+Install WKOS from the Terminal for General
 
 ```bash
 wget -O install_wkos.sh https://raw.githubusercontent.com/XDEVGMS/WKOS/refs/heads/main/Install/install_wkos.sh && bash install_wkos.sh
+```
+
+Install WKOS from the Terminal for Orange Pi
+
+```bash
+wget -O install_wkos_orpi.sh https://raw.githubusercontent.com/XDEVGMS/WKOS/refs/heads/main/Install/install_wkos_orpi.sh && bash install_wkos_orpi.sh
 ```
 
 Uninstall WKOS from the terminal
