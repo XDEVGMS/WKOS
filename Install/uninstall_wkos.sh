@@ -1,5 +1,14 @@
 #!/bin/bash
 clear
+
+# Capture the actual absolute path when the script starts
+SCRIPT_PATH="$(realpath "$0")"
+# Cleanup script safely
+cleanup() {
+  sudo rm -f -- "$SCRIPT_PATH"
+}
+trap cleanup EXIT
+
 cat << "EOF"
 __        __   _     _  __           ___  ____  
 \ \      / /__| |__ | |/ /___ _   _ / _ \/ ___| 
@@ -9,7 +18,7 @@ __        __   _     _  __           ___  ____
                               |___/             
 							  
 ----- WebKeyOS | TENSOR CORE Uninstall GXDEV -----	
--------------------------------------- v1.0 ------	
+-------------------------------------- v1.2 ------	
 EOF
 
 # Ask user to confirm uninstall
