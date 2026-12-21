@@ -59,7 +59,7 @@ wget -O uninstall_wkos.sh https://raw.githubusercontent.com/XDEVGMS/WKOS/refs/he
 ![](https://i.imgur.com/waxVImv.png)
 
 
-## Features
+## Kernel Tensor 3.0.5 features / Ver. 3.X.X LTS
 
 Items marked **[New]** were added recently.
 
