@@ -74,7 +74,7 @@ Items marked **[New]** were added recently.
 | **Containers and Cluster** | **[New]** Manage Docker containers, images and compose stacks<br>**[New]** Container Apps: publish any web server on the WebKeyOS port for users to pin to their desktop<br>**[New]** Cluster: join several WebKeyOS servers into one, with a shared and replicated `cluster:/` drive and jobs that run on the best node)) |
 | **Networking and Security** | mDNS and SSDP discovery, UPnP port forwarding, Wi-Fi management (wpa_supplicant or nmcli) and realtime network statistics<br>Static web server with a personal homepage for each user<br>Users and permission groups, OAuth, LDAP, auto login tokens<br>IP white / blacklist, exponential login timeout, HTTPS with your own certificate |
 
-## Requirements
+## Minimum requirements
 
 | | |
 |---|---|
@@ -225,8 +225,10 @@ Example
 
 Launcher is required for performing OTA updates in webkeyos so you don't need to ssh into your host every time you need to update WebKeyOS. You can install it via the installation script or install it manually. See more in the following repository. 
 
-https://github.com/XDEVGMS/WKOS/releases/tag/main
-
+```
+//Example link download LauncherOTA
+https://github.com/XDEVGMS/WKOS/releases/download/main/launcherOTA_linux_
+```
 ### Storage Configuration
 
 Visit System Settings > Disk & Storage > System Storage Pools, click **Add drive** and follow the on screen steps.
