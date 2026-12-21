@@ -5,26 +5,11 @@ Ej: Raspberry Pi 4B, Raspberry Pi Zero W, Orange Pi, tiny VPS en lightsail o ram
 
 Hecho con ❤️ por el equipo de XDEV Team, Nayeli, Kenai y ZKS.
 
--Kernel v3.1.9 LTS (Stable)
-
--Web UI v4.1.5
-
+-Kernel 3.0.5 / Ver v3.X.X LTS (Stable)
+-WebUI v4.1.5
 -LauncherOTA v2.1
 
 ![](https://i.imgur.com/waxVImv.png)
-
--WKOSServ Subservicios
-
--WKOSApps Aplicaciones web
-
--WKOSGames juegos web
-
--WKOSLng
-
--WKOSBg video Login
-
-![](https://i.imgur.com/waxVImv.png)
-
 
 Linux (armv6 / v7, arm64 and amd64)
 
