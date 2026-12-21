@@ -5,7 +5,7 @@ Ej: Raspberry Pi 4B, Raspberry Pi Zero W, Orange Pi, tiny VPS en lightsail o ram
 
 Hecho con ❤️ por el equipo de XDEV Team, Nayeli, Kenai y ZKS.
 
--Kernel 3.0.5 / Ver v3.X.X LTS (Stable)
+-Kernel 3.0.5 / Ver 3.X.X LTS (Stable)
 -WebUI v4.1.5
 -LauncherOTA v2.1
 
