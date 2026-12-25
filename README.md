@@ -21,7 +21,7 @@ Install WKOS from the Terminal for General
 wget -O install_wkos.sh https://raw.githubusercontent.com/XDEVGMS/WKOS/refs/heads/main/Install/install_wkos.sh && bash install_wkos.sh
 ```
 
-Install WKOS from the Terminal for Orange Pi
+Install WKOS from the Terminal for Orange Pi 2w
 
 ```bash
 wget -O install_wkos_orpi.sh https://raw.githubusercontent.com/XDEVGMS/WKOS/refs/heads/main/Install/install_wkos_orpi.sh && bash install_wkos_orpi.sh
