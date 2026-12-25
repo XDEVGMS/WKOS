@@ -30,7 +30,7 @@ wget -O install_wkos_orpi.sh https://raw.githubusercontent.com/XDEVGMS/WKOS/refs
 Update Launcher WKOS from the Terminal for General
 
 ```bash
-wget -O install_wkos_orpi.sh https://raw.githubusercontent.com/XDEVGMS/WKOS/refs/heads/main/Install/install_wkos_orpi.sh && bash install_wkos_orpi.sh
+wget -O launcher_update.sh https://raw.githubusercontent.com/XDEVGMS/WKOS/refs/heads/main/Install/launcher_update.sh && bash launcher_update.sh
 ```
 
 Uninstall WKOS from the terminal
