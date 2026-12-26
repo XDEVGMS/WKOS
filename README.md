@@ -61,7 +61,7 @@ Items marked **[New]** were added recently.
 
 | | |
 |---|---|
-| Minimum | 512 MB memory and 1.5 GB storage (e.g. Raspberry Pi Zero W) |
+| Minimum | 256 MB memory and 1.5 GB storage (e.g. Raspberry Pi Zero W / Orange Pi 2W / 2G-iot) |
 | Recommended | 4 GB memory or more (e.g. Raspberry Pi 4 / 5 or an x86 mini PC) |
 | Operating system | Debian based Linux (Debian, Ubuntu, Raspberry Pi OS, Armbian), Windows or macOS. Some hardware features are Linux only |
 | Optional | ffmpeg (media transcoding), mdadm (RAID), nmcli or wpa_supplicant (Wi-Fi), Docker (containers) |
