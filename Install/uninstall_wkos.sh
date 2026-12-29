@@ -17,8 +17,7 @@ __        __   _     _  __           ___  ____
    \_/\_/ \___|_.__/|_|\_\___|\__, |\___/|____/ 
                               |___/             
 							  
------ WebKeyOS | TENSOR CORE Uninstall GXDEV -----	
--------------------------------------- v1.2.1 ----
+WebKeyOS | TENSOR CORE Uninstall GXDEV -- v1.2.1 --
 
 Uninstall WebKeyOS?
 
