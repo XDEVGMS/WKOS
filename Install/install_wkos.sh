@@ -47,19 +47,28 @@ cd webkeyos || exit
 
 # Run apt-updates Linux
 clear
+echo "*******************"
 echo "Check linux Update"
+echo "*******************"
 ${sudo}apt-get update
 
 clear
+
+echo "*******************"
 echo "Full linux Upgrade"
+echo "*******************"
 ${sudo}apt-get full-upgrade -y
 
 clear
+echo "*******************"
 echo "Install or Update Net-Tools (Ffmpeg)"
+echo "*******************"
 ${sudo}apt-get install ffmpeg net-tools -y
 
 clear
+echo "*******************"
 echo "Install or Update Tools (Samba)"
+echo "*******************"
 ${sudo}apt-get install samba -y
 clear
 
@@ -90,7 +99,9 @@ else
 fi
 
 # Download the WebKeyOS binary
+echo "********************************************************"
 echo "Downloading WebKeyOS Core from ${download_url} ..."
+echo "********************************************************"
 wget -O webkeyos "${download_url}"
 chmod +x webkeyos
 
@@ -104,8 +115,11 @@ if [[ "$arch" == "amd64" || "$arch" == "arm" || "$arch" == "arm64" ]]; then
   case ${answer:0:1} in
       y|Y )
           # Download the appropriate binary
+		  
+          echo "*************************************************"
           echo "Downloading WebKeyOS LauncherOTA from GITHUB/ ..."
-          case "$arch" in
+          echo "*************************************************"
+		  case "$arch" in
               amd64)
                   launcher_url="https://github.com/XDEVGMS/WKOS/releases/download/main/launcherOTA_linux_amd64"
                   ;;
