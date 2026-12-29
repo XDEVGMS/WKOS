@@ -18,8 +18,9 @@ __        __   _     _  __           ___  ____
                               |___/             
 							  
 ----- WebKeyOS | TENSOR CORE Uninstall GXDEV -----	
--------------------------------------- v1.3 ------
--Uninstall WebKeyOS?
+-------------------------------------- v1.2.1 ----
+
+Uninstall WebKeyOS?
 
 EOF
 
