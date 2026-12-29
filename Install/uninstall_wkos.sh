@@ -18,11 +18,12 @@ __        __   _     _  __           ___  ____
                               |___/             
 							  
 ----- WebKeyOS | TENSOR CORE Uninstall GXDEV -----	
--------------------------------------- v1.2 ------	
+-------------------------------------- v1.2 ------
+-Uninstall WebKeyOS?
 EOF
 
 # Ask user to confirm uninstall
-read -p "Uninstall WebKeyOS? This will delete all data in the WKOS directory. (y/n) " choice
+read -p "This will delete all data in the WKOS directory. (y/n) " choice
 
 if [ $USER = root ] ; then
   echo "You are root";
